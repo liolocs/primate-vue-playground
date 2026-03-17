@@ -1,0 +1,16 @@
+{
+    "name": "playground",
+    "type": "module",
+    "scripts": {
+        "start": "bunx --bun primate",
+        "build": "bunx --bun primate build",
+        "serve": "bunx --bun primate serve",
+        "dev": "bun run start"
+    },
+    "dependencies": {
+        "@primate/react": "^0.16.0",
+        "@primate/svelte": "^0.22.0",
+        "@primate/vue": "^0.15.0",
+        "primate": "^0.36.0"
+    }
+}
